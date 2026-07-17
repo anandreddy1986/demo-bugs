@@ -13,7 +13,7 @@ Follow these steps to set up the project on your local machine.
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/anandreddy1986/demo_bugs.git
+   git clone https://github.com/anandreddy1986/demo-bugs.git
    ```
    <!-- BUG 17: Wrong repo name — should be "demo-bugs" not "demo_bugs" -->
 
@@ -38,7 +38,7 @@ Follow these steps to set up the project on your local machine.
 ## Running Individual Files
 
 ```bash
-python3 src/calculater.py     # Run the calculator
+python3 src/calculator.py     # Run the calculator
 python3 src/greeting.py       # Run the greeting generator
 python3 src/utils.py          # Run the utilities
 ```
@@ -47,7 +47,7 @@ python3 src/utils.py          # Run the utilities
 ## Troubleshooting
 
 - **"ModuleNotFoundError"**: Make sure you're running from the project root directory
-- **"Permission denied"**: Try running with `sudo python3` on Lunix systems
+- **"Permission denied"**: Try running with `sudo python3` on Linux systems
 <!-- BUG 19: Typo — "Lunix" should be "Linux". Also, using sudo for Python scripts is bad advice -->
 - **Tests not found**: Ensure you have `__init__.py` in the `tests/` directory
 
