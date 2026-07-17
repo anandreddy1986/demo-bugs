@@ -9,7 +9,7 @@ A: This is a practice repository for the OpenSource LaunchPad workshop. It conta
 A: Not at all! The bugs range from simple typos to logic errors. Start with the ones labeled "Easy" in the issues tab.
 
 **Q: What language is this project in?**
-A: The project is written in Java.
+A: The project is written in Python.
 <!-- BUG 20: Wrong language — the project is written in Python, not Java -->
 
 ## Contributing
