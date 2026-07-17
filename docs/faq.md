@@ -10,7 +10,6 @@ A: Not at all! The bugs range from simple typos to logic errors. Start with the 
 
 **Q: What language is this project in?**
 A: The project is written in Python.
-<!-- BUG 20: Wrong language — the project is written in Python, not Java -->
 
 ## Contributing
 
