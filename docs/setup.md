@@ -38,7 +38,7 @@ Follow these steps to set up the project on your local machine.
 ## Running Individual Files
 
 ```bash
-python3 src/calculater.py     # Run the calculator
+python3 src/calculator.py     # Run the calculator
 python3 src/greeting.py       # Run the greeting generator
 python3 src/utils.py          # Run the utilities
 ```
