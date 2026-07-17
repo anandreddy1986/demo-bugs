@@ -13,7 +13,7 @@ Follow these steps to set up the project on your local machine.
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/anandreddy1986/demo_bugs.git
+   git clone https://github.com/anandreddy1986/demo-bugs.git
    ```
    <!-- BUG 17: Wrong repo name — should be "demo-bugs" not "demo_bugs" -->
 
