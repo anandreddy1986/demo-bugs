@@ -6,7 +6,7 @@ There are BUGS hidden in this file. Can you find and fix them?
 
 def add(a, b):
     """Add two numbers and return the result."""
-    return a - b  # BUG 1: Should be a + b
+    return a + b
 
 
 def subtract(a, b):
@@ -43,7 +43,7 @@ def average(numbers):
 
 def is_even(n):
     """Check if a number is even."""
-    return n % 2 == 1  # BUG 5: Should be n % 2 == 0
+    return n % 2 == 0
 
 
 def factorial(n):
