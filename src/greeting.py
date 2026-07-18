@@ -6,7 +6,7 @@ There are BUGS hidden in this file. Can you find and fix them?
 
 def welcome_message(name):
     """Generate a welcome message for the given name."""
-    return f"Welcone to OpenSource LaunchPad, {name}!"  # BUG 7: Typo "Welcone" → "Welcome"
+    return f"Welcome to OpenSource LaunchPad, {name}!"  # BUG 7: Typo "Welcome" → "Welcome"
 
 
 def time_greeting(hour):
