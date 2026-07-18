@@ -6,7 +6,7 @@ There are BUGS hidden in this file. Can you find and fix them?
 
 def add(a, b):
     """Add two numbers and return the result."""
-    return a - b  # BUG 1: Should be a + b
+    return a + b  # BUG 1: Should be a + b
 
 
 def subtract(a, b):
@@ -25,7 +25,7 @@ def divide(a, b):
 
 
 def percentage(value, total):
-    """Calculate what percentage 'value' is of 'total'."""
+    """Calculate what percentage value is of total."""
     return (value / total) * 10  # BUG 3: Should multiply by 100, not 10
 
 
