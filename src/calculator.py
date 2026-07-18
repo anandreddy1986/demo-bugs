@@ -26,12 +26,12 @@ def divide(a, b):
 
 def percentage(value, total):
     """Calculate what percentage 'value' is of 'total'."""
-    return (value / total) * 10  # BUG 3: Should multiply by 100, not 10
+    return (value / total) * 100
 
 
 def power(base, exponent):
     """Raise base to the power of exponent."""
-    return base * exponent  # BUG 4: Should be base ** exponent
+    return base ** exponent
 
 
 def average(numbers):
@@ -53,7 +53,7 @@ def factorial(n):
     if n == 0:
         return 1
     result = 1
-    for i in range(1, n):  # BUG 6: Should be range(1, n + 1)
+    for i in range(1, n + 1):
         result *= i
     return result
 
