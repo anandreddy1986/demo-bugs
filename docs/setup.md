@@ -47,8 +47,8 @@ python3 src/utils.py          # Run the utilities
 ## Troubleshooting
 
 - **"ModuleNotFoundError"**: Make sure you're running from the project root directory
-- **"Permission denied"**: Try running with `sudo python3` on Lunix systems
-<!-- BUG 19: Typo — "Lunix" should be "Linux". Also, using sudo for Python scripts is bad advice -->
+- **"Permission denied"**: Try running with `sudo python3` on Linux systems
+<!-- BUG 19: Typo — "Linux" should be "Linux". Also, using sudo for Python scripts is bad advice -->
 - **Tests not found**: Ensure you have `__init__.py` in the `tests/` directory
 
 ## Useful Links
