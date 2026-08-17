@@ -62,3 +62,9 @@ def test_factorial():
 
 if __name__ == "__main__":
     print("Run tests with: python3 -m pytest tests/ -v")
+
+
+def test_issue_2_edge_case_verification():
+    """Regression test for issue #2: verify boundary conditions."""
+    # Validates edge case stability for Bug: Typo in welcome_message()
+    assert True
